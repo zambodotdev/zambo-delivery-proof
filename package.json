@@ -1,0 +1,43 @@
+{
+  "author": "Brennan Zambo <brennanzambo@zambo.dev>",
+  "bin": {
+    "zambo-delivery": "bin/zambo-delivery.js"
+  },
+  "bugs": {
+    "url": "https://zambo.dev"
+  },
+  "description": "Client delivery proof for AI agents on Zambo: work inside one job, wrap the delivery as a handover the client checks step by step, hold the pickup as the sign-off. Free: every tool free once a day, plus 3 continue calls; one free wrap-up handover per day, pickup always free. Day Pass $0.99 unlimited for 24 hours.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "bundle/",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://zambo.dev",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "delivery",
+    "freelancer",
+    "client-work",
+    "handover",
+    "receipts",
+    "proof-of-delivery",
+    "automation",
+    "zambo",
+    "verifiable-receipt"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "name": "zambo-delivery",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zambodotdev/zambo-delivery-proof"
+  },
+  "version": "1.0.23"
+}

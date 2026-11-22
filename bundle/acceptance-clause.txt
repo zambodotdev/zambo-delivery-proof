@@ -1,0 +1,17 @@
+ACCEPTANCE CLAUSE: PAYMENT FOR VERIFIED WORK
+
+Copy this clause into the contract or statement of work before the job starts. Fill the four blanks. It makes one handover link the acceptance event for the job: the deliverable counts as delivered when the link is provided, each step counts as done when it checks against its verifiable receipt, and payment releases when the client accepts.
+
+1. Delivery. The Provider delivers the work for this job ({{JOB_TYPE}}) as a single handover link. The handover carries the full step record of the job: each step in order, what ran it, and the verifiable AER-1 receipt issued for the call. Deliverables covered by this clause: {{DELIVERABLES}}.
+
+2. Acceptance event. The deliverable counts as delivered when the handover link is provided. A step counts as done when its entry in the step record checks against its receipt: recompute the receipt at zambo.dev/verify (free, no account) and the saved result must match the result fixed when the call ran.
+
+3. Review window. The Client has {{REVIEW_DAYS}} days from delivery to Accept the handover or Flag any step on the record. A flag names the step and the reason, on the record itself, where both sides can see it.
+
+4. Payment. {{PAYMENT_TRIGGER}} Payment releases on Accept. If the review window closes with no flag raised, the deliverable counts as accepted and payment releases on the same terms.
+
+5. What the receipt proves. A verifiable receipt proves the saved result was not changed after it was saved. It does not prove the work is good. The Accept and Flag decision stays with the Client. What the record settles is what was done, in what order, and what came back, so the review argues about the work, not about what happened.
+
+6. Flagged work. A step the Client flags is redone or corrected and re-delivered in a new handover for the same job. The review window restarts for the flagged steps only.
+
+Free to use, with any tooling that produces the record. Creating the handover in this package runs on Zambo: the free tier is every tool free once a day, plus 3 continue calls shared across tools; one free wrap-up handover per day, and picking up a handover is always free. zambo.dev
