@@ -329,7 +329,7 @@ Receipts prove the saved result was not changed since it was saved. They do not 
 
 ## What it costs
 
-Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Zambo, built by Brennan Zambo, the creator of the AER-1 standard, runs 153 tools in total, 37 on the default surface, behind one MCP endpoint: https://zambo.dev/mcp
+Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Zambo, built by Brennan Zambo, the creator of the AER-1 standard, runs 153 tools in total, behind one MCP endpoint: https://zambo.dev/mcp
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
 
