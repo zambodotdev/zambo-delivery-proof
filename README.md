@@ -151,7 +151,7 @@ zambo-delivery score note.txt
 zambo-delivery score note.txt --json
 ```
 
-Next steps carry the most weight (20 of 100): they are the section a pickup acts on first, and the one summaries most often skip. The scorer also states its own limit in the output: a score says the note carries what a continuation needs; it cannot say the work in the note is true. A summary alone proves nothing about what ran. A Zambo handover attaches the step record and a verifiable receipt for each call, so the receiver checks the work instead of trusting the note. Scoring is free and local; creating the handover runs on the free tier (every tool free once a day, plus 3 continue calls shared across tools; one free wrap-up handover per day, pickup always free). Guide: https://rambozambodotdev.gitlab.io/aer1-hub/handover-readiness-score.html
+Next steps carry the most weight (20 of 100): they are the section a pickup acts on first, and the one summaries most often skip. The scorer also states its own limit in the output: a score says the note carries what a continuation needs; it cannot say the work in the note is true. A summary alone proves nothing about what ran. A Zambo handover attaches the step record and a verifiable receipt for each call, so the receiver checks the work instead of trusting the note. Scoring is free and local; creating the handover runs on the 72-hour free trial (which starts after the first successful work tool; pickup always free). Guide: https://rambozambodotdev.gitlab.io/aer1-hub/handover-readiness-score.html
 
 ## The evidence-gap check: would your agent record pass an audit?
 
@@ -162,7 +162,7 @@ zambo-delivery evidence --answers yyyynnuuyyyy
 zambo-delivery evidence --answers yyyynnuuyyyy --pack sample-pack.html
 ```
 
-The Article 12 clock, stated correctly: the high-risk record-keeping duties apply from 2 December 2027 (Regulation (EU) 2026/1744 moved them; deployers keep logs at least 6 months under Article 26(6)). That is a runway, not a reprieve: records cannot be backfilled, so the cheap time to start keeping them is now. The --pack option writes a one-job sample evidence pack built from a fictional job, labeled SAMPLE in the title, the header, and the footer, showing the shape an auditor receives: job record, steps with a receipt per step, the approval record, the retention note. The checker states its own limit in the output: it scores your answers, it cannot inspect your systems, and a clean score is not a certification or a compliance determination. Checking is free and local; running the work on Zambo, where the record closes most of these gaps by construction, starts on the free tier (every tool free once a day, plus 3 continue calls shared across tools; one free wrap-up handover per day, pickup always free). Guide: https://rambozambodotdev.gitlab.io/aer1-hub/evidence-gap-checker.html
+The Article 12 clock, stated correctly: the high-risk record-keeping duties apply from 2 December 2027 (Regulation (EU) 2026/1744 moved them; deployers keep logs at least 6 months under Article 26(6)). That is a runway, not a reprieve: records cannot be backfilled, so the cheap time to start keeping them is now. The --pack option writes a one-job sample evidence pack built from a fictional job, labeled SAMPLE in the title, the header, and the footer, showing the shape an auditor receives: job record, steps with a receipt per step, the approval record, the retention note. The checker states its own limit in the output: it scores your answers, it cannot inspect your systems, and a clean score is not a certification or a compliance determination. Checking is free and local; running the work on Zambo, where the record closes most of these gaps by construction, starts on the 72-hour free trial (which starts after the first successful work tool; pickup always free). Guide: https://rambozambodotdev.gitlab.io/aer1-hub/evidence-gap-checker.html
 
 ## The three rules that carry the whole pattern
 
@@ -185,10 +185,9 @@ The Article 12 clock, stated correctly: the high-risk record-keeping duties appl
 
 ## What it costs
 
-Every tool free once a day, plus 3 continue calls shared across tools, metered per network. One free wrap-up handover per day, and picking up a handover is always free.
+Work runs on the 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free.
 The run in `RUN.md` spent 4 counted calls for the worker and 1 for
-the client, so a delivery shaped like this runs free. Past free, the
-line is per network: a Day Pass is $0.99, unlimited for 24 hours;
+the client, so a delivery shaped like this runs free. Past the trial, the line is: a Day Pass is $0.99 for 24 hours;
 the Zambo Pass is $29 for 30 days. Both are one-time payments, never
 subscriptions.
 
@@ -268,7 +267,7 @@ Digest handover: https://zambo.dev/handover/121aa53f-1981-4330-9133-49e386aabf1e
 
 Start free: https://zambo.dev/add/ . Verify any receipt: https://zambo.dev/verify/ . The family page: https://rambozambodotdev.gitlab.io/aer1-hub/the-pattern-family.html
 
-## When you hit the daily free limit
+## When the trial ends
 
 You get a 72-hour free trial, and picking up work in another AI is always free. When the trial ends mid-job, saved jobs, handovers, and receipts stay available, so the job record stays intact and nothing already saved is lost. A Day Pass ($0.99 for 24 hours) or the Zambo Pass ($29 for 30 days) continues the work, one payment, no auto-renewal.
 
@@ -308,7 +307,7 @@ https://zambo.dev/verify/ .
 
 zambo-delivery puts the client delivery proof pattern in an agent's hands: the skill, the runnable delivery and checker, and the proof run, all teaching the live Zambo endpoint, every step returning a verifiable AER-1 receipt. It joins the Zambo package estate. The live home of those receipts is Zambo, the verifiable work layer for AI. Connect any AI to the live endpoint at https://zambo.dev/mcp or add Zambo to your AI in one step at https://zambo.dev/add/
 
-Free tier: every tool free once a day, plus 3 continue calls; picking up in another AI is always free. The Day Pass is $0.99 for 24 hours, unlimited.
+Free trial: 72 hours from the first successful work tool; picking up in another AI is always free. The Day Pass is $0.99 for 24 hours.
 
 Install:
 
@@ -327,7 +326,7 @@ Receipts prove the saved result was not changed since it was saved. They do not 
 
 ## What it costs
 
-Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Zambo, built by Brennan Zambo, the creator of the AER-1 standard, runs 153 tools in total, behind one MCP endpoint: https://zambo.dev/mcp
+Work runs on the 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free. Zambo, built by Brennan Zambo, the creator of the AER-1 standard, runs 153 tools in total, behind one MCP endpoint: https://zambo.dev/mcp
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
 
