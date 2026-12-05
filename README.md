@@ -142,7 +142,7 @@ zambo-delivery clause --job-type "website build" --deliverables "design, copy, a
 
 Four blanks: the job type, the deliverables, the review window, and the payment trigger. The clause also states the honest limit in writing, where both sides sign it: a verifiable receipt proves the saved result was not changed after it was saved; it does not prove the work is good. The Accept and Flag decision stays with the client. What the record settles is what was done, in what order, and what came back, so the review argues about the work, not about what happened.
 
-## The handover readiness score: is your handoff note enough?
+## The handover readiness score: is your handover note enough?
 
 Switching AIs mid-job usually means pasting the last session's summary into the next one and hoping. Whether the pickup works depends on what that note actually carries. The scorer checks a pasted note against the seven things a continuation needs (goal, done, decisions, next steps, blockers, evidence, artifacts), scores it out of 100 with the found line or the named gap for each, and prints a corrected structured draft with the missing sections marked MISSING:
 
