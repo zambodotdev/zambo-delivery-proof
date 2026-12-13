@@ -194,6 +194,15 @@ the client, so a delivery shaped like this runs free. Past the trial, the line i
 the Zambo Pass is $29 for 30 days. Both are one-time payments, never
 subscriptions.
 
+The proof itself is priced flat, never per check. Every step of a
+delivery gets its own verifiable receipt: the whole job is receipted,
+not a sample, and there is no per-check or per-receipt charge on top
+of the pass. One Day Pass covers a full delivery day; one Pass covers
+a month of deliveries, across every client you deliver to in that
+window, the same flat way. Checking the pack and checking any receipt
+in it stay free for the client, with no account, so the person paying
+for the work can check every step before they accept it.
+
 ## The Zambo pattern family: five packages, one work layer
 
 Zambo is the verifiable work layer for AI: 154 tools behind one MCP endpoint (https://zambo.dev/mcp), a verifiable AER-1 receipt for every job, and handovers that move work between agents. Free trial: call request_trial inside the MCP with your email, open the confirmation link, and the 72 hours start on your first real work call; no card and no account; picking up a handover is always free. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days. A receipt proves the saved result was not changed; it does not prove the answer was right.
